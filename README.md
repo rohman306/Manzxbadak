@@ -1,0 +1,2 @@
+# Manzxbadak
+Buat senang aj
